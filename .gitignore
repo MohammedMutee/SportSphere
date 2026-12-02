@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+
+# API keys / secrets - never commit
+LLM_Api's/
+*.key
